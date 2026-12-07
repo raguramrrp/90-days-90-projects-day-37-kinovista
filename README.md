@@ -63,10 +63,6 @@ Conventional movie-ticketing websites reduce auditorium selection to flat 2D gri
 | :---: | :---: |
 | ![Seat Selection Locked](screenshots/seat-selection-locked.png) | ![Booking Confirmed QR](screenshots/booking-confirmed-qr.png) |
 
-| Interactive 3D Layout Editor | 3D Simulation Lab (Concurrency Stress Test) |
-| :---: | :---: |
-| ![Admin 3D Editor](screenshots/admin-3d-editor.png) | ![Simulation Lab 3D](screenshots/simulation-lab-3d.png) |
-
 ---
 
 ## 5. Architecture Overview
