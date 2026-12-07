@@ -1,0 +1,12 @@
+[project]
+name = "kinovista-backend"
+version = "1.0.0"
+description = "KinoVista 3D — Realistic 3D Cinema Auditorium Ticketing, Management & Simulation Platform"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
