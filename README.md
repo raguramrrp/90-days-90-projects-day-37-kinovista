@@ -184,11 +184,5 @@ Verified test results on this environment:
 - **Future Enhancements**: Multi-auditorium complex switching, automated scheduled show templates, and WebXR headset walkthrough mode.
 
 ---
-
-## 12. Learning Outcomes & Resume Keywords
-**Skills & Keywords**: `FastAPI`, `SQLAlchemy 2.0`, `Alembic`, `PostgreSQL`, `WebSockets`, `Three.js`, `React Three Fiber`, `InstancedMesh`, `glTF / GLB`, `TypeScript`, `TanStack Query`, `Zustand`, `Transactional Concurrency Control`, `Dynamic Pricing`, `HMAC-SHA256 QR Verification`, `Playwright E2E`, `Pytest`, `Vitest`.
-
----
-
-## 13. License & Attribution
+## 12. License & Attribution
 Released under the [MIT License](LICENSE). All 3D `.glb` models, SVG posters, and architectural meshes were authored cleanly for this project; see [data/README.md](data/README.md) for attribution details.
